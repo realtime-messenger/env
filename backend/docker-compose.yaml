@@ -1,0 +1,14 @@
+name: realtime-messenger
+version: '3.8'
+services:
+  backend:
+    container_name: ${COMPOSE_PROJECT_NAME}-backend
+    image: ghcr.io/realtime-messenger/backend:latest
+    restart: always
+    ports:
+      - "127.0.0.1:8080:8080"
+    env_file:
+      - .env
+
+
+

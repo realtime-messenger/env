@@ -1,0 +1,12 @@
+name: realtime-messenger
+version: '3.8'
+services:
+  online-tracking-service:
+    container_name: ${COMPOSE_PROJECT_NAME}-ots
+    image: ghcr.io/realtime-messenger/online-tracker:latest
+    ports:
+      - "127.0.0.1:50052:50051"
+    env_file:
+      - .env
+
+
